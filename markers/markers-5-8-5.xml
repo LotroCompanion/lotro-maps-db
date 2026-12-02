@@ -48905,6 +48905,7 @@
 <marker id="1482604626" label="Eggplant" category="77" did="1879517082" parentZoneId="1879500838" longitude="-32.857723" latitude="-50.248104"/>
 <marker id="1482604627" label="Blight Frog" category="78" did="1879354666" parentZoneId="1879500838" longitude="-32.857723" latitude="-50.248104"/>
 <marker id="1482604628" label="Moor-rat" category="78" did="1879369243" parentZoneId="1879500838" longitude="-32.857723" latitude="-50.248104"/>
+<marker id="1482608640" label="Gundurai" category="74" did="1879509541" parentZoneId="1879500838" longitude="-32.87539" latitude="-49.42299"/>
 <marker id="1482608641" label="Blighted Great Bramble" category="71" did="1879516911" parentZoneId="1879500838" longitude="-32.87237" latitude="-49.509144"/>
 <marker id="1482608642" label="Blighted Tangle-sire" category="71" did="1879516919" parentZoneId="1879500838" longitude="-32.78246" latitude="-49.34389"/>
 <marker id="1482608643" label="Blighted Great Thicket" category="71" did="1879516916" parentZoneId="1879500838" longitude="-32.81046" latitude="-49.500614"/>
@@ -48912,64 +48913,63 @@
 <marker id="1482608651" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.867393" latitude="-49.38034"/>
 <marker id="1482608652" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.867393" latitude="-49.38034"/>
 <marker id="1482608653" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.867393" latitude="-49.38034"/>
-<marker id="1482608656" label="Fushaum Sûlm" category="74" did="1879514036" parentZoneId="1879500838" longitude="-32.875515" latitude="-49.42477"/>
-<marker id="1482608658" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.965137" latitude="-49.396175"/>
-<marker id="1482608659" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.965137" latitude="-49.396175"/>
-<marker id="1482608660" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.965137" latitude="-49.396175"/>
-<marker id="1482608661" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.95627" latitude="-49.30023"/>
-<marker id="1482608662" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.95627" latitude="-49.30023"/>
-<marker id="1482608663" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.95627" latitude="-49.30023"/>
-<marker id="1482608664" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.82986" latitude="-49.406033"/>
-<marker id="1482608665" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.82986" latitude="-49.406033"/>
-<marker id="1482608666" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.82986" latitude="-49.406033"/>
-<marker id="1482608667" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.800438" latitude="-49.29271"/>
-<marker id="1482608668" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.800438" latitude="-49.29271"/>
-<marker id="1482608669" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.800438" latitude="-49.29271"/>
-<marker id="1482608670" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.843388" latitude="-49.21649"/>
-<marker id="1482608671" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.843388" latitude="-49.21649"/>
-<marker id="1482608672" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.843388" latitude="-49.21649"/>
-<marker id="1482608673" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.816113" latitude="-49.56674"/>
-<marker id="1482608674" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.816113" latitude="-49.56674"/>
-<marker id="1482608675" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.816113" latitude="-49.56674"/>
-<marker id="1482608676" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.79379" latitude="-49.46011"/>
-<marker id="1482608677" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.79379" latitude="-49.46011"/>
-<marker id="1482608678" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.79379" latitude="-49.46011"/>
-<marker id="1482608679" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.89371" latitude="-49.53486"/>
-<marker id="1482608680" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.89371" latitude="-49.53486"/>
-<marker id="1482608681" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.89371" latitude="-49.53486"/>
-<marker id="1482608682" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.9804" latitude="-49.569324"/>
-<marker id="1482608683" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.9804" latitude="-49.569324"/>
-<marker id="1482608684" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.9804" latitude="-49.569324"/>
-<marker id="1482608685" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.950954" latitude="-49.45059"/>
-<marker id="1482608686" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.950954" latitude="-49.45059"/>
-<marker id="1482608687" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.950954" latitude="-49.45059"/>
-<marker id="1482608688" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.909473" latitude="-49.48626"/>
-<marker id="1482608689" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.909473" latitude="-49.48626"/>
-<marker id="1482608690" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.909473" latitude="-49.48626"/>
-<marker id="1482608691" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.78157" latitude="-49.53765"/>
-<marker id="1482608692" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.78157" latitude="-49.53765"/>
-<marker id="1482608693" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.78157" latitude="-49.53765"/>
-<marker id="1482608694" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.895947" latitude="-49.51795"/>
-<marker id="1482608695" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.895947" latitude="-49.51795"/>
-<marker id="1482608696" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.895947" latitude="-49.51795"/>
-<marker id="1482608697" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.832325" latitude="-49.45653"/>
-<marker id="1482608698" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.832325" latitude="-49.45653"/>
-<marker id="1482608699" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.832325" latitude="-49.45653"/>
-<marker id="1482608700" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.806435" latitude="-49.395844"/>
-<marker id="1482608701" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.806435" latitude="-49.395844"/>
-<marker id="1482608702" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.806435" latitude="-49.395844"/>
-<marker id="1482608703" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.785713" latitude="-49.28767"/>
-<marker id="1482608704" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.785713" latitude="-49.28767"/>
-<marker id="1482608705" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.785713" latitude="-49.28767"/>
-<marker id="1482608706" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.823563" latitude="-49.210133"/>
-<marker id="1482608707" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.823563" latitude="-49.210133"/>
-<marker id="1482608708" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.823563" latitude="-49.210133"/>
-<marker id="1482608709" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.97623" latitude="-49.3061"/>
-<marker id="1482608710" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.97623" latitude="-49.3061"/>
-<marker id="1482608711" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.97623" latitude="-49.3061"/>
-<marker id="1482608712" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-33.00198" latitude="-49.419888"/>
-<marker id="1482608713" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-33.00198" latitude="-49.419888"/>
-<marker id="1482608714" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-33.00198" latitude="-49.419888"/>
+<marker id="1482608654" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.965137" latitude="-49.396175"/>
+<marker id="1482608655" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.965137" latitude="-49.396175"/>
+<marker id="1482608656" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.965137" latitude="-49.396175"/>
+<marker id="1482608657" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.95627" latitude="-49.30023"/>
+<marker id="1482608658" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.95627" latitude="-49.30023"/>
+<marker id="1482608659" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.95627" latitude="-49.30023"/>
+<marker id="1482608660" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.82986" latitude="-49.406033"/>
+<marker id="1482608661" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.82986" latitude="-49.406033"/>
+<marker id="1482608662" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.82986" latitude="-49.406033"/>
+<marker id="1482608663" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.800438" latitude="-49.29271"/>
+<marker id="1482608664" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.800438" latitude="-49.29271"/>
+<marker id="1482608665" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.800438" latitude="-49.29271"/>
+<marker id="1482608666" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.843388" latitude="-49.21649"/>
+<marker id="1482608667" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.843388" latitude="-49.21649"/>
+<marker id="1482608668" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.843388" latitude="-49.21649"/>
+<marker id="1482608669" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.816113" latitude="-49.56674"/>
+<marker id="1482608670" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.816113" latitude="-49.56674"/>
+<marker id="1482608671" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.816113" latitude="-49.56674"/>
+<marker id="1482608672" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.79379" latitude="-49.46011"/>
+<marker id="1482608673" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.79379" latitude="-49.46011"/>
+<marker id="1482608674" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.79379" latitude="-49.46011"/>
+<marker id="1482608675" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.89371" latitude="-49.53486"/>
+<marker id="1482608676" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.89371" latitude="-49.53486"/>
+<marker id="1482608677" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.89371" latitude="-49.53486"/>
+<marker id="1482608678" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.9804" latitude="-49.569324"/>
+<marker id="1482608679" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.9804" latitude="-49.569324"/>
+<marker id="1482608680" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.9804" latitude="-49.569324"/>
+<marker id="1482608681" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.950954" latitude="-49.45059"/>
+<marker id="1482608682" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.950954" latitude="-49.45059"/>
+<marker id="1482608683" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.950954" latitude="-49.45059"/>
+<marker id="1482608684" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.909473" latitude="-49.48626"/>
+<marker id="1482608685" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.909473" latitude="-49.48626"/>
+<marker id="1482608686" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.909473" latitude="-49.48626"/>
+<marker id="1482608687" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.78157" latitude="-49.53765"/>
+<marker id="1482608688" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.78157" latitude="-49.53765"/>
+<marker id="1482608689" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.78157" latitude="-49.53765"/>
+<marker id="1482608690" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.895947" latitude="-49.51795"/>
+<marker id="1482608691" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.895947" latitude="-49.51795"/>
+<marker id="1482608692" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.895947" latitude="-49.51795"/>
+<marker id="1482608693" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.832325" latitude="-49.45653"/>
+<marker id="1482608694" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.832325" latitude="-49.45653"/>
+<marker id="1482608695" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.832325" latitude="-49.45653"/>
+<marker id="1482608696" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.806435" latitude="-49.395844"/>
+<marker id="1482608697" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.806435" latitude="-49.395844"/>
+<marker id="1482608698" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.806435" latitude="-49.395844"/>
+<marker id="1482608699" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.785713" latitude="-49.28767"/>
+<marker id="1482608700" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.785713" latitude="-49.28767"/>
+<marker id="1482608701" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.785713" latitude="-49.28767"/>
+<marker id="1482608702" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.823563" latitude="-49.210133"/>
+<marker id="1482608703" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.823563" latitude="-49.210133"/>
+<marker id="1482608704" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.823563" latitude="-49.210133"/>
+<marker id="1482608705" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-32.97623" latitude="-49.3061"/>
+<marker id="1482608706" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-32.97623" latitude="-49.3061"/>
+<marker id="1482608707" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-32.97623" latitude="-49.3061"/>
+<marker id="1482608708" label="Desert Artifact" category="50" did="1879517168" parentZoneId="1879500838" longitude="-33.00198" latitude="-49.419888"/>
+<marker id="1482608709" label="Backpack" category="72" did="1879517662" parentZoneId="1879500838" longitude="-33.00198" latitude="-49.419888"/>
+<marker id="1482608710" label="Well-preserved Desert Artifact" category="50" did="1879517165" parentZoneId="1879500838" longitude="-33.00198" latitude="-49.419888"/>
 <marker id="1482612736" label="Blighted Great Bramble" category="71" did="1879516911" parentZoneId="1879500838" longitude="-33.04257" latitude="-48.492107"/>
 <marker id="1482612737" label="Blighted Great Bramble" category="71" did="1879516911" parentZoneId="1879500838" longitude="-33.094833" latitude="-48.488495"/>
 <marker id="1482612738" label="Blighted Great Bramble" category="71" did="1879516911" parentZoneId="1879500838" longitude="-32.941544" latitude="-48.808857"/>
