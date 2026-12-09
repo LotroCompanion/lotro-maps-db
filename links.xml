@@ -783,6 +783,7 @@
 <link parentId="268455152" contentLayerId="0" target="268454915" label="To: Idagâl" from="-85.924706/-67.74118"/>
 <link parentId="268455160" contentLayerId="0" target="268454914" label="To: Mûr Ghala (The Ridge of Plenty)" from="-137.9375/-98.50625"/>
 <link parentId="268455160" contentLayerId="0" target="268454915" label="To: Idagâl" from="-140.4125/-98.33125"/>
+<link parentId="1879466308" contentLayerId="0" target="1879473820" label="To: The Brew and Bounty" from="-89.382286/-69.09408" to="53.25998/-29.19002" type="TO_DUNGEON"/>
 <link parentId="1879191798" contentLayerId="0" target="1879112701" label="To: Tomb of Maenadar" from="-146.11159/41.803005" to="56.099785/-66.09459" type="TO_DUNGEON"/>
 <link parentId="1879466308" contentLayerId="0" target="1879473817" label="To: Training Hall" from="-88.86954/-70.509125" to="53.249783/-30.79993" type="TO_DUNGEON"/>
 <link parentId="1879466308" contentLayerId="0" target="1879470446" label="To: The Keep of Lond Cirion" from="-89.00535/-69.32512" to="-89.063866/-70.000435" type="TO_DUNGEON"/>
@@ -880,9 +881,9 @@
 <link parentId="1879063932" contentLayerId="0" target="1879162981" label="To: The Festival Arena" from="-103.306046/-13.763525" to="52.82742/-105.676056" type="TO_DUNGEON"/>
 <link parentId="1879063932" contentLayerId="0" target="1879190616" label="To: The Greenhouse" from="-102.959694/-13.785976" to="51.629257/74.85056" type="TO_DUNGEON"/>
 <link parentId="1879063932" contentLayerId="0" target="1879487380" label="To: Ukhbab-gairu, Vault of the Great Forge" from="-103.44291/-13.881289" to="-146.15984/38.63379" type="TO_DUNGEON"/>
-<link parentId="1879456564" contentLayerId="2" target="1879466492" label="To: Gladion's Home" from="-59.754227/-63.296677" to="54.8191/-29.22127" type="TO_DUNGEON"/>
 <link parentId="1879063932" contentLayerId="268435481" target="1879051237" label="To: Rockbelly Pit" from="-102.52729/-15.848408" to="51.240505/75.28899" type="TO_DUNGEON"/>
 <link parentId="1879063932" contentLayerId="0" target="1879051237" label="To: Rockbelly Pit" from="-102.30006/-15.746044" to="51.107265/75.122696" type="TO_DUNGEON"/>
+<link parentId="1879456564" contentLayerId="2" target="1879466492" label="To: Gladion's Home" from="-59.754227/-63.296677" to="54.8191/-29.22127" type="TO_DUNGEON"/>
 <link parentId="1879456564" contentLayerId="0" target="1879480640" label="To: Apothecary" from="-59.088573/-63.496864" to="54.786972/-37.230526" type="TO_DUNGEON"/>
 <link parentId="1879063932" contentLayerId="0" target="1879051237" label="To: Rockbelly Pit" from="-101.56156/-15.860635" to="51.240505/75.28899" type="TO_DUNGEON"/>
 <link parentId="1879063932" contentLayerId="268435486" target="1879048404" label="To: Silver Deep" from="-101.63822/-14.250576" to="50.930508/77.42711" type="TO_DUNGEON"/>
@@ -890,12 +891,13 @@
 <link parentId="1879063932" contentLayerId="268435481" target="1879048404" label="To: Silver Deep" from="-101.63822/-14.250576" to="50.930508/77.42711" type="TO_DUNGEON"/>
 <link parentId="1879196939" contentLayerId="268435770" target="1879200368" label="To: The Frostbluff Theatre" from="-95.44365/12.137558" to="53.05879/-94.30742" type="TO_DUNGEON"/>
 <link parentId="1879196939" contentLayerId="0" target="1879200368" label="To: The Frostbluff Theatre" from="-95.44119/12.137558" to="53.05879/-94.30742" type="TO_DUNGEON"/>
+<link parentId="1879196939" contentLayerId="0" target="1879538724" label="To: Falinda Gawkes's House" from="-95.50172/12.169795" to="54.863846/-89.210075" type="TO_DUNGEON"/>
 <link parentId="1879201343" contentLayerId="0" target="1879198102" label="To: Ost Dunhoth" from="-94.96146/68.01978" to="-145.21237/73.67695" type="TO_DUNGEON"/>
 <link parentId="1879063924" contentLayerId="0" target="1879181967" label="To: The Festival Garden" from="-93.2402/-24.807636" to="52.938477/-107.40177" type="TO_DUNGEON"/>
 <link parentId="1879506392" contentLayerId="0" target="1879513799" label="To: Infirmary of the Harlond" from="-56.45901/15.911884" to="52.59158/66.68467" type="TO_DUNGEON"/>
+<link parentId="1879063924" contentLayerId="0" target="1879048580" label="To: Scholar's Enclave" from="-93.17074/-24.207422" to="53.991386/-45.686287" type="TO_DUNGEON"/>
 <link parentId="1879407601" contentLayerId="0" target="1879407792" label="To: The Mûmak and Keep" from="-56.9458/20.812782" to="53.429802/41.101658" type="TO_DUNGEON"/>
 <link parentId="1879407601" contentLayerId="0" target="1879407791" label="To: The Merry Swan" from="-56.585594/21.020351" to="53.24381/67.21726" type="TO_DUNGEON"/>
-<link parentId="1879063924" contentLayerId="0" target="1879048580" label="To: Scholar's Enclave" from="-93.17074/-24.207422" to="53.991386/-45.686287" type="TO_DUNGEON"/>
 <link parentId="1879407601" contentLayerId="0" target="1879407783" label="To: Blue Theatre" from="-56.59191/21.45748" to="53.204727/25.778349" type="TO_DUNGEON"/>
 <link parentId="1879407601" contentLayerId="2" target="1879407795" label="To: The Thirsty Seer" from="-56.53731/21.81876" to="53.33412/27.499228" type="TO_DUNGEON"/>
 <link parentId="1879456564" contentLayerId="2" target="1879475536" label="To: Vault" from="-55.807842/-67.05228" to="54.799843/-35.634792" type="TO_DUNGEON"/>
@@ -931,20 +933,19 @@
 <link parentId="1879098736" contentLayerId="268435473" target="1879102314" label="To: Standard House" from="-89.38574/-25.917646" to="41.19994/61.21945" type="TO_DUNGEON"/>
 <link parentId="1879102448" contentLayerId="0" target="1879107610" label="To: Näky-kolo" from="-84.68699/20.625801" to="53.03535/61.229668" type="TO_DUNGEON"/>
 <link parentId="1879442885" contentLayerId="0" target="1879446545" label="To: The Elbow's Bend" from="-82.387764/-26.067186" to="-82.04366/-27.149755" type="TO_DUNGEON"/>
-<link parentId="1879456564" contentLayerId="0" target="1879465383" label="To: Galengam's Divine and Delicate Draughts" from="-56.18707/-67.20475" to="54.819294/-24.162695" type="TO_DUNGEON"/>
 <link parentId="1879442885" contentLayerId="0" target="1879446546" label="To: The Brimful Quiver" from="-82.41277/-23.592733" to="-82.89784/-24.346142" type="TO_DUNGEON"/>
 <link parentId="1879102451" contentLayerId="0" target="1879103873" label="To: Icereave Mines" from="-81.95966/8.872939" to="53.129726/-33.996727" type="TO_DUNGEON"/>
-<link parentId="1879407601" contentLayerId="2" target="1879407793" label="To: The Splintered Shield" from="-55.601933/20.605206" to="55.024178/27.499697" type="TO_DUNGEON"/>
+<link parentId="1879456564" contentLayerId="0" target="1879465383" label="To: Galengam's Divine and Delicate Draughts" from="-56.18707/-67.20475" to="54.819294/-24.162695" type="TO_DUNGEON"/>
 <link parentId="1879442885" contentLayerId="0" target="1879446708" label="To: Secret Hideout" from="-80.730644/-24.220741" to="-81.478516/-24.719414" type="TO_DUNGEON"/>
+<link parentId="1879407601" contentLayerId="2" target="1879407793" label="To: The Splintered Shield" from="-55.601933/20.605206" to="55.024178/27.499697" type="TO_DUNGEON"/>
 <link parentId="1879102451" contentLayerId="0" target="1879110076" label="To: Peikko Den" from="-79.8152/9.480547" to="52.868885/-35.246796" type="TO_DUNGEON"/>
-<link parentId="1879407601" contentLayerId="0" target="1879407789" label="To: Houses of Lore" from="-56.337936/21.745049" to="52.982517/33.36497" type="TO_DUNGEON"/>
 <link parentId="1879442885" contentLayerId="0" target="1879446706" label="To: Nobottle Post Office" from="-78.853676/-27.618994" to="50.78535/-28.399687" type="TO_DUNGEON"/>
 <link parentId="1879442885" contentLayerId="0" target="1879446544" label="To: 8 Honeymead Lane" from="-79.058014/-27.435625" to="49.3892/-25.044462" type="TO_DUNGEON"/>
 <link parentId="1879442885" contentLayerId="0" target="1879446550" label="To: 9 Honeymead Lane" from="-79.112564/-27.384178" to="50.721092/-26.76699" type="TO_DUNGEON"/>
 <link parentId="1879442885" contentLayerId="0" target="1879446547" label="To: The Fox and Fiddle" from="-78.9301/-27.183544" to="-78.86091/-27.589775" type="TO_DUNGEON"/>
+<link parentId="1879407601" contentLayerId="0" target="1879407789" label="To: Houses of Lore" from="-56.337936/21.745049" to="52.982517/33.36497" type="TO_DUNGEON"/>
 <link parentId="1879407601" contentLayerId="2" target="1879407787" label="To: Houses of Healing" from="-56.101025/21.949257" to="52.014023/54.11611" type="TO_DUNGEON"/>
 <link parentId="1879442885" contentLayerId="0" target="1879446548" label="To: Hubo Clayhanger's House" from="-79.2423/-26.661572" to="-79.90161/-26.608389" type="TO_DUNGEON"/>
-<link parentId="1879407601" contentLayerId="2" target="1879408328" label="To: The High Hall" from="-55.792305/21.955605" to="51.731033/78.75871" type="TO_DUNGEON"/>
 <link parentId="1879442885" contentLayerId="0" target="1879446549" label="To: The Roaring Bull" from="-78.582115/-22.180332" to="-78.3095/-23.093632" type="TO_DUNGEON"/>
 <link parentId="1879205998" contentLayerId="0" target="1879198096" label="To: Sâri-surma" from="-78.336464/20.045937" to="52.074726/9.953135" type="TO_DUNGEON"/>
 <link parentId="1879442885" contentLayerId="0" target="1879446707" label="To: Hunters' Hall" from="-77.877884/-19.572226" to="49.99869/-30.415625" type="TO_DUNGEON"/>
@@ -960,9 +961,8 @@
 <link parentId="1879098737" contentLayerId="0" target="1879102320" label="To: Standard House" from="-75.078094/-36.087254" to="41.902283/54.752266" type="TO_DUNGEON"/>
 <link parentId="1879064016" contentLayerId="0" target="1879085958" label="To: The Michel Delving Training Hall" from="-75.05253/-34.15116" to="53.198982/-57.197777" type="TO_DUNGEON"/>
 <link parentId="1879064016" contentLayerId="0" target="1879085957" label="To: The Michel Delving Vendor Hall" from="-74.96465/-34.16285" to="53.11076/-56.44383" type="TO_DUNGEON"/>
-<link parentId="1879407601" contentLayerId="0" target="1879407788" label="To: High Stables Interior" from="-55.644333/22.648973" to="53.23295/34.65451" type="TO_DUNGEON"/>
+<link parentId="1879407601" contentLayerId="2" target="1879408328" label="To: The High Hall" from="-55.792305/21.955605" to="51.731033/78.75871" type="TO_DUNGEON"/>
 <link parentId="1879064016" contentLayerId="0" target="1879048193" label="To: The Bird and Baby Inn" from="-75.35491/-33.37964" to="-75.04803/-34.2582" type="TO_DUNGEON"/>
-<link parentId="1879407601" contentLayerId="0" target="1879407786" label="To: Southern Great Guest-house" from="-55.85288/22.183886" to="53.100586/31.811132" type="TO_DUNGEON"/>
 <link parentId="1879064016" contentLayerId="0" target="1879092132" label="To: The Mathom House" from="-75.56945/-33.369198" to="53.2024/-72.462006" type="TO_DUNGEON"/>
 <link parentId="1879048193" contentLayerId="0" target="1879048193" label="To: The Bird and Baby Inn" from="-75.20617/-34.306103" to="-75.25803/-34.307674" type="TO_DUNGEON"/>
 <link parentId="1879048193" contentLayerId="0" target="1879048193" label="To: The Bird and Baby Inn" from="-75.249435/-34.306873" to="-75.1977/-34.306297" type="TO_DUNGEON"/>
@@ -976,8 +976,8 @@
 <link parentId="1879098737" contentLayerId="0" target="1879102308" label="To: Standard House" from="-74.60144/-35.65412" to="41.102303/54.755642" type="TO_DUNGEON"/>
 <link parentId="1879098737" contentLayerId="0" target="1879102331" label="To: Deluxe House" from="-74.72368/-36.009647" to="42.520645/53.505623" type="TO_DUNGEON"/>
 <link parentId="1879064016" contentLayerId="0" target="1879051247" label="To: The Shire Auction Hall" from="-74.75978/-34.17081" to="53.198944/-49.211155" type="TO_DUNGEON"/>
-<link parentId="1879407601" contentLayerId="0" target="1879407790" label="To: Merethrond - Banquet Hall" from="-55.93382/22.662655" to="53.10008/30.066816" type="TO_DUNGEON"/>
-<link parentId="1879407601" contentLayerId="268436399" target="1879407790" label="To: Merethrond - Banquet Hall" from="-55.93382/22.662655" to="53.10008/30.066816" type="TO_DUNGEON"/>
+<link parentId="1879407601" contentLayerId="0" target="1879407788" label="To: High Stables Interior" from="-55.644333/22.648973" to="53.23295/34.65451" type="TO_DUNGEON"/>
+<link parentId="1879407601" contentLayerId="0" target="1879407786" label="To: Southern Great Guest-house" from="-55.85288/22.183886" to="53.100586/31.811132" type="TO_DUNGEON"/>
 <link parentId="1879098737" contentLayerId="0" target="1879102332" label="To: Standard House" from="-73.32912/-37.251747" to="42.702286/54.752266" type="TO_DUNGEON"/>
 <link parentId="1879098737" contentLayerId="0" target="1879102344" label="To: Standard House" from="-73.37236/-37.54457" to="43.502285/54.752266" type="TO_DUNGEON"/>
 <link parentId="1879098737" contentLayerId="0" target="1879102344" label="To: Standard House" from="-73.31918/-37.675243" to="43.502285/54.752266" type="TO_DUNGEON"/>
@@ -988,6 +988,8 @@
 <link parentId="1879098737" contentLayerId="0" target="1879102332" label="To: Standard House" from="-73.381714/-36.67784" to="42.702286/54.752266" type="TO_DUNGEON"/>
 <link parentId="1879098737" contentLayerId="0" target="1879102332" label="To: Standard House" from="-73.76985/-36.61831" to="42.702286/54.752266" type="TO_DUNGEON"/>
 <link parentId="1879098737" contentLayerId="0" target="1879102352" label="To: Deluxe House" from="-73.38423/-36.931416" to="44.120644/53.505623" type="TO_DUNGEON"/>
+<link parentId="1879407601" contentLayerId="0" target="1879407790" label="To: Merethrond - Banquet Hall" from="-55.93382/22.662655" to="53.10008/30.066816" type="TO_DUNGEON"/>
+<link parentId="1879407601" contentLayerId="268436399" target="1879407790" label="To: Merethrond - Banquet Hall" from="-55.93382/22.662655" to="53.10008/30.066816" type="TO_DUNGEON"/>
 <link parentId="1879098737" contentLayerId="0" target="1879099102" label="To: Homestead Provisions" from="-73.69467/-36.851707" to="-74.300766/-35.67369" type="TO_DUNGEON"/>
 <link parentId="1879098737" contentLayerId="0" target="1879102308" label="To: Standard House" from="-73.64359/-36.152237" to="41.10256/54.755215" type="TO_DUNGEON"/>
 <link parentId="1879098737" contentLayerId="0" target="1879102306" label="To: Kinship House" from="-73.40031/-35.70506" to="40.89285/52.440468" type="TO_DUNGEON"/>
@@ -1002,21 +1004,21 @@
 <link parentId="1879064018" contentLayerId="0" target="1879048525" label="To: Great Smials" from="-71.13309/-33.60452" to="53.284237/-6.4746485" type="TO_DUNGEON"/>
 <link parentId="1879064018" contentLayerId="0" target="1879048509" label="To: Esilia's House" from="-71.08316/-33.044598" to="53.144375/-11.519228" type="TO_DUNGEON"/>
 <link parentId="1879064017" contentLayerId="0" target="1879048196" label="To: The Ivy Bush" from="-71.13417/-31.348934" to="-70.8582/-31.572655" type="TO_DUNGEON"/>
-<link parentId="1879407601" contentLayerId="0" target="1879407794" label="To: The Haven" from="-54.883347/21.266981" to="53.199413/64.52359" type="TO_DUNGEON"/>
 <link parentId="1879064017" contentLayerId="0" target="1879531061" label="To: Haldo's Smial" from="-71.00483/-31.083387" to="-144.3521/59.568943" type="TO_DUNGEON"/>
 <link parentId="1879064026" contentLayerId="0" target="1879051240" label="To: Bag End" from="-71.317215/-29.350195" to="54.187733/-33.061806" type="TO_DUNGEON"/>
 <link parentId="1879064026" contentLayerId="0" target="1879190927" label="To: The Haunted Burrow" from="-71.57563/-29.57746" to="51.684277/16.725176" type="TO_DUNGEON"/>
 <link parentId="1879064026" contentLayerId="0" target="1879223137" label="To: The Keg-race of Thorin's Hall" from="-71.21095/-29.823133" to="54.38295/-111.00475" type="TO_DUNGEON"/>
+<link parentId="1879407601" contentLayerId="0" target="1879407794" label="To: The Haven" from="-54.883347/21.266981" to="53.199413/64.52359" type="TO_DUNGEON"/>
 <link parentId="1879064017" contentLayerId="0" target="1879048205" label="To: The Green Dragon" from="-69.63698/-31.804922" to="-69.45532/-32.971066" type="TO_DUNGEON"/>
 <link parentId="1879407601" contentLayerId="2" target="1879407785" label="To: The House of Craft" from="-54.927303/23.16169" to="53.200176/62.476387" type="TO_DUNGEON"/>
-<link parentId="1879456564" contentLayerId="2" target="1879466491" label="To: Barracks" from="-54.77779/-67.10426" to="54.77648/-25.991434" type="TO_DUNGEON"/>
 <link parentId="1879191260" contentLayerId="268435510" target="1879191259" label="To: Blackwold Camp" from="-67.18266/-34.546856" to="-68.074684/-34.33622" type="TO_DUNGEON"/>
 <link parentId="1879064017" contentLayerId="0" target="1879048212" label="To: The Floating Log Inn" from="-68.04492/-31.65999" to="-67.68762/-32.775146" type="TO_DUNGEON"/>
 <link parentId="1879064023" contentLayerId="0" target="1879048217" label="To: The Plough and Stars" from="-68.08407/-27.634697" to="-67.34969/-28.318651" type="TO_DUNGEON"/>
-<link parentId="1879407601" contentLayerId="0" target="1879407784" label="To: City Stables Interior" from="-53.772938/22.399872" to="53.24404/36.299248" type="TO_DUNGEON"/>
+<link parentId="1879456564" contentLayerId="2" target="1879466491" label="To: Barracks" from="-54.77779/-67.10426" to="54.77648/-25.991434" type="TO_DUNGEON"/>
 <link parentId="1879064023" contentLayerId="0" target="1879048518" label="To: Brockenborings Watch Office" from="-68.08838/-27.484413" to="53.205624/-7.554863" type="TO_DUNGEON"/>
 <link parentId="1879086553" contentLayerId="0" target="1879090259" label="To: Tinnudir Keep" from="-68.0437/-11.984687" to="53.798904/-70.80767" type="TO_DUNGEON"/>
 <link parentId="1879086547" contentLayerId="0" target="1879205399" label="To: Haudh Eldacar" from="-66.81802/-17.153114" to="-67.31618/-17.53546" type="TO_DUNGEON"/>
+<link parentId="1879407601" contentLayerId="0" target="1879407784" label="To: City Stables Interior" from="-53.772938/22.399872" to="53.24404/36.299248" type="TO_DUNGEON"/>
 <link parentId="1879086547" contentLayerId="0" target="1879205400" label="To: Haudh Arantar" from="-66.27111/-17.228779" to="-66.831/-19.13079" type="TO_DUNGEON"/>
 <link parentId="1879086547" contentLayerId="0" target="1879205397" label="To: Haudh Valandur" from="-66.51222/-16.424473" to="-66.54326/-17.688768" type="TO_DUNGEON"/>
 <link parentId="1879086547" contentLayerId="0" target="1879205398" label="To: Haudh Eärendur" from="-66.44224/-15.950097" to="-66.79654/-17.734589" type="TO_DUNGEON"/>
@@ -1038,8 +1040,8 @@
 <link parentId="1879063998" contentLayerId="0" target="1879191805" label="To: Haudh Nogbenn" from="-55.356247/-33.04031" to="-145.85599/43.406895" type="TO_DUNGEON"/>
 <link parentId="1879063998" contentLayerId="0" target="1879191804" label="To: Haudh Methernil" from="-55.482918/-31.462666" to="-145.55452/56.523182" type="TO_DUNGEON"/>
 <link parentId="1879063998" contentLayerId="0" target="1879191803" label="To: The Barrow of Taradan" from="-54.97577/-30.865742" to="-145.51428/53.59451" type="TO_DUNGEON"/>
-<link parentId="1879456570" contentLayerId="0" target="1879466493" label="To: The Crossing-hall" from="-49.501278/-72.18545" to="54.751385/-27.81" type="TO_DUNGEON"/>
 <link parentId="1879063986" contentLayerId="0" target="1879051243" label="To: Barad Eithel" from="-55.376846/-3.873291" to="-55.59999/-3.636455" type="TO_DUNGEON"/>
+<link parentId="1879456570" contentLayerId="0" target="1879466493" label="To: The Crossing-hall" from="-49.501278/-72.18545" to="54.751385/-27.81" type="TO_DUNGEON"/>
 <link parentId="1879063999" contentLayerId="0" target="1879191801" label="To: Gwantham" from="-54.355194/-34.597374" to="-146.21873/46.976658" type="TO_DUNGEON"/>
 <link parentId="1879063998" contentLayerId="0" target="1879191807" label="To: The Barrow of Ringdor" from="-54.693485/-31.249891" to="-146.68982/54.155388" type="TO_DUNGEON"/>
 <link parentId="1879063986" contentLayerId="0" target="1879051245" label="To: Barad Narthan" from="-54.50452/-4.485322" to="-54.808308/-3.674863" type="TO_DUNGEON"/>
@@ -1080,11 +1082,11 @@
 <link parentId="1879064015" contentLayerId="0" target="1879048557" label="To: The Prancing Pony" from="-51.286083/-29.526386" to="53.293613/1.0342871" type="TO_DUNGEON"/>
 <link parentId="1879064015" contentLayerId="0" target="1879048557" label="To: The Prancing Pony" from="-51.27912/-29.640635" to="53.151543/1.2117089" type="TO_DUNGEON"/>
 <link parentId="1879064015" contentLayerId="0" target="1879048557" label="To: The Prancing Pony" from="-51.25453/-29.604755" to="53.152107/1.0211035" type="TO_DUNGEON"/>
-<link parentId="1879456569" contentLayerId="0" target="1879461248" label="To: Lighthouse of Aerthir" from="-39.96787/-84.35658" to="52.70658/77.184784" type="TO_DUNGEON"/>
 <link parentId="1879445911" contentLayerId="0" target="1879531001" label="To: Melur's Cottage" from="-50.504414/-51.012924" to="-50.766853/-51.587326" type="TO_DUNGEON"/>
 <link parentId="1879064015" contentLayerId="0" target="1879051230" label="To: Bree-town Auction Hall" from="-50.5936/-31.937069" to="53.047012/-48.623604" type="TO_DUNGEON"/>
 <link parentId="1879064015" contentLayerId="0" target="1879051230" label="To: Bree-town Auction Hall" from="-50.461433/-31.970097" to="52.954414/-48.52093" type="TO_DUNGEON"/>
 <link parentId="1879064012" contentLayerId="0" target="1879048542" label="To: Ellie Cutleaf's House" from="-50.574287/-28.136444" to="53.210075/-2.780664" type="TO_DUNGEON"/>
+<link parentId="1879456569" contentLayerId="0" target="1879461248" label="To: Lighthouse of Aerthir" from="-39.96787/-84.35658" to="52.70658/77.184784" type="TO_DUNGEON"/>
 <link parentId="1879064013" contentLayerId="0" target="1879051235" label="To: Staddle Arms" from="-49.499218/-31.023066" to="-50.04712/-31.80831" type="TO_DUNGEON"/>
 <link parentId="1879064012" contentLayerId="0" target="1879048648" label="To: The Comb and Wattle Inn" from="-49.417862/-28.7083" to="54.318184/77.33978" type="TO_DUNGEON"/>
 <link parentId="1879064012" contentLayerId="0" target="1879048459" label="To: Training Hall" from="-49.312214/-28.742235" to="53.226776/-52.331596" type="TO_DUNGEON"/>
@@ -1141,7 +1143,6 @@
 <link parentId="1879098738" contentLayerId="268435473" target="1879102334" label="To: Deluxe House" from="-47.552685/-35.51665" to="42.543552/57.284626" type="TO_DUNGEON"/>
 <link parentId="1879064013" contentLayerId="0" target="1879232812" label="To: Grobo Dogwort's House" from="-47.47337/-31.114813" to="54.0007/75.67156" type="TO_DUNGEON"/>
 <link parentId="1879064013" contentLayerId="0" target="1879232813" label="To: Grobo Dogwort's Shed" from="-47.551495/-31.101826" to="54.16367/78.78035" type="TO_DUNGEON"/>
-<link parentId="1879456569" contentLayerId="0" target="1879461249" label="To: Hall of Ost Anglebed" from="-39.157597/-78.489975" to="53.243767/75.22068" type="TO_DUNGEON"/>
 <link parentId="1879064014" contentLayerId="0" target="1879048237" label="To: Hunting Lodge" from="-46.97001/-24.902567" to="-47.606834/-25.117245" type="TO_DUNGEON"/>
 <link parentId="1879098738" contentLayerId="0" target="1879102311" label="To: Standard House" from="-46.117764/-36.5699" to="41.24162/58.17465" type="TO_DUNGEON"/>
 <link parentId="1879098738" contentLayerId="268435473" target="1879102311" label="To: Standard House" from="-46.120594/-36.570038" to="41.24162/58.17465" type="TO_DUNGEON"/>
@@ -1167,8 +1168,9 @@
 <link parentId="1879445911" contentLayerId="0" target="1879451217" label="To: Bledri's House" from="-44.73163/-50.390717" to="-2.713086/-122.00917" type="TO_DUNGEON"/>
 <link parentId="1879445911" contentLayerId="0" target="1879451218" label="To: Aldyth's House" from="-44.63029/-50.26631" to="-1.1886231/-121.98136" type="TO_DUNGEON"/>
 <link parentId="1879445911" contentLayerId="0" target="1879451216" label="To: Crossway House" from="-44.908787/-50.26763" to="-4.5823827/-122.28709" type="TO_DUNGEON"/>
-<link parentId="1879456569" contentLayerId="0" target="1879461250" label="To: Prison" from="-38.86995/-78.6172" to="53.40793/74.055954" type="TO_DUNGEON"/>
+<link parentId="1879456569" contentLayerId="0" target="1879461249" label="To: Hall of Ost Anglebed" from="-39.157597/-78.489975" to="53.243767/75.22068" type="TO_DUNGEON"/>
 <link parentId="1879445911" contentLayerId="0" target="1879451216" label="To: Crossway House" from="-44.95867/-50.237934" to="-4.645449/-122.247635" type="TO_DUNGEON"/>
+<link parentId="1879456569" contentLayerId="0" target="1879461250" label="To: Prison" from="-38.86995/-78.6172" to="53.40793/74.055954" type="TO_DUNGEON"/>
 <link parentId="1879445911" contentLayerId="0" target="1879451220" label="To: Rendal's House" from="-45.082626/-50.199104" to="2.0361817/-122.00691" type="TO_DUNGEON"/>
 <link parentId="1879445911" contentLayerId="0" target="1879451222" label="To: Herne Mayor's Office" from="-44.575165/-49.665447" to="5.123838/-122.01207" type="TO_DUNGEON"/>
 <link parentId="1879445911" contentLayerId="0" target="1879451219" label="To: Aberthol's House" from="-44.847218/-49.39113" to="0.40249023/-121.982666" type="TO_DUNGEON"/>
@@ -1192,7 +1194,6 @@
 <link parentId="1879063961" contentLayerId="0" target="1879076058" label="To: Carn Dûm Sewers" from="-34.675858/12.972168" to="-33.981846/13.997432" type="TO_DUNGEON"/>
 <link parentId="1879063961" contentLayerId="0" target="1879076058" label="To: Carn Dûm Sewers" from="-34.56535/12.645596" to="-33.79/13.847929" type="TO_DUNGEON"/>
 <link parentId="1879063980" contentLayerId="0" target="1879181985" label="To: Tham Úmdúr" from="-33.248173/-7.893496" to="52.181736/34.851913" type="TO_DUNGEON"/>
-<link parentId="1879462984" contentLayerId="0" target="1879469853" label="To: Armoury of Furukzahar" from="-35.08121/-69.46974" to="53.22699/-16.44751" type="TO_DUNGEON"/>
 <link parentId="1879063961" contentLayerId="0" target="1879051227" label="To: Carn Dûm Sewers" from="-33.280193/12.669199" to="-34.067177/12.566045" type="TO_DUNGEON"/>
 <link parentId="1879063961" contentLayerId="0" target="1879051227" label="To: Carn Dûm Sewers" from="-33.58948/12.522871" to="-34.313984/12.21414" type="TO_DUNGEON"/>
 <link parentId="1879063961" contentLayerId="0" target="1879051227" label="To: Carn Dûm Sewers" from="-33.324306/12.862949" to="-34.07961/12.6672945" type="TO_DUNGEON"/>
@@ -1200,23 +1201,24 @@
 <link parentId="1879063961" contentLayerId="0" target="1879048289" label="To: Castle of the Witch-king" from="-33.58459/14.03833" to="-35.678185/13.73872" type="TO_DUNGEON"/>
 <link parentId="1879063961" contentLayerId="0" target="1879048289" label="To: Castle of the Witch-king" from="-33.578983/14.172265" to="-35.57913/12.943125" type="TO_DUNGEON"/>
 <link parentId="1879063949" contentLayerId="0" target="1879157469" label="To: Iorvinas" from="-32.934383/-32.807224" to="53.41623/-103.96035" type="TO_DUNGEON"/>
+<link parentId="1879462984" contentLayerId="0" target="1879469853" label="To: Armoury of Furukzahar" from="-35.08121/-69.46974" to="53.22699/-16.44751" type="TO_DUNGEON"/>
 <link parentId="1879462984" contentLayerId="0" target="1879469855" label="To: Throne of Furukzahar" from="-35.41042/-69.47263" to="53.374275/-13.200293" type="TO_DUNGEON"/>
-<link parentId="1879462984" contentLayerId="0" target="1879469852" label="To: Guest Chambers" from="-35.008194/-69.97374" to="53.228767/-18.047022" type="TO_DUNGEON"/>
 <link parentId="1879453095" contentLayerId="0" target="1879453611" label="To: DNT - CARN DUM CATHEDRAL" from="-33.046883/73.39701" to="49.15664/75.60025" type="TO_DUNGEON"/>
-<link parentId="1879462984" contentLayerId="0" target="1879469854" label="To: Kitchens of Furukzahar" from="-35.55/-69.9807" to="53.199295/-14.818144" type="TO_DUNGEON"/>
 <link parentId="1879063949" contentLayerId="0" target="1879157469" label="To: Iorvinas" from="-31.337656/-33.645226" to="53.819294/-104.67736" type="TO_DUNGEON"/>
 <link parentId="1879453095" contentLayerId="0" target="1879453499" label="To: Sagroth" from="-31.426308/71.03359" to="49.328026/77.24055" type="TO_DUNGEON"/>
+<link parentId="1879462984" contentLayerId="0" target="1879469852" label="To: Guest Chambers" from="-35.008194/-69.97374" to="53.228767/-18.047022" type="TO_DUNGEON"/>
 <link parentId="1879453095" contentLayerId="0" target="1879453609" label="To: Gwathrenost" from="-31.19085/73.12598" to="49.64961/72.79804" type="TO_DUNGEON"/>
 <link parentId="1879453095" contentLayerId="0" target="1879456523" label="To: Gwathrenost" from="-31.21249/73.63" to="49.649178/73.12439" type="TO_DUNGEON"/>
+<link parentId="1879462984" contentLayerId="0" target="1879469854" label="To: Kitchens of Furukzahar" from="-35.55/-69.9807" to="53.199295/-14.818144" type="TO_DUNGEON"/>
 <link parentId="1879063968" contentLayerId="0" target="1879084150" label="To: Tunnel to Asht-Shâpol" from="-30.12702/8.921621" to="-30.652275/8.37333" type="TO_DUNGEON"/>
 <link parentId="1879063968" contentLayerId="0" target="1879084150" label="To: Tunnel to Asht-Shâpol" from="-30.330723/9.151015" to="-30.20408/7.2317677" type="TO_DUNGEON"/>
 <link parentId="1879453095" contentLayerId="0" target="1879456002" label="To: DNT - CARN DUM UNDERCOURT" from="-30.409237/70.3976" to="49.202362/76.34984" type="TO_DUNGEON"/>
 <link parentId="1879453095" contentLayerId="0" target="1879453610" label="To: DNT - CARN DUM UNDERCOURT" from="-30.293945/70.0517" to="49.200134/76.33" type="TO_DUNGEON"/>
 <link parentId="1879445918" contentLayerId="0" target="1879448953" label="To: Butcher's Shop" from="-29.449892/-64.68301" to="54.802948/47.588398" type="TO_DUNGEON"/>
 <link parentId="1879445918" contentLayerId="0" target="1879454258" label="To: The Boat and Basket" from="-29.225615/-65.01689" to="54.786053/46.18867" type="TO_DUNGEON"/>
-<link parentId="1879500823" contentLayerId="0" target="1879516598" label="To: Hall of Lajór" from="-61.167732/-64.813995" to="54.197693/39.57" type="TO_DUNGEON"/>
 <link parentId="1879063949" contentLayerId="0" target="1879084149" label="To: The Lore-tower" from="-29.506367/-30.973505" to="-30.000488/-31.472128" type="TO_DUNGEON"/>
 <link parentId="1879063965" contentLayerId="0" target="1879102540" label="To: Dor Gûl" from="-29.247334/5.352168" to="54.268867/64.43246" type="TO_DUNGEON"/>
+<link parentId="1879500823" contentLayerId="0" target="1879516598" label="To: Hall of Lajór" from="-61.167732/-64.813995" to="54.197693/39.57" type="TO_DUNGEON"/>
 <link parentId="1879456571" contentLayerId="0" target="1879461369" label="To: Merchant Hall of Pelargir" from="-34.29207/-83.78155" to="-34.827957/-84.775085" type="TO_DUNGEON"/>
 <link parentId="1879063952" contentLayerId="0" target="1879084151" label="To: Barad Dhorn" from="-27.386162/-29.784433" to="-27.677002/-30.02289" type="TO_DUNGEON"/>
 <link parentId="1879445918" contentLayerId="0" target="1879455496" label="To: The Stony Leap" from="-25.495312/-63.006084" to="54.83627/44.219177" type="TO_DUNGEON"/>
@@ -1234,12 +1236,12 @@
 <link parentId="1879456571" contentLayerId="0" target="1879461653" label="To: Pelargir Armoury" from="-32.4112/-83.38867" to="-33.228447/-83.6266" type="TO_DUNGEON"/>
 <link parentId="1879063934" contentLayerId="0" target="1879048291" label="To: Torogrod" from="-20.321346/-29.50957" to="-20.428135/-30.491102" type="TO_DUNGEON"/>
 <link parentId="1879456571" contentLayerId="0" target="1879461816" label="To: Sirgon's Manor" from="-32.657433/-82.616806" to="-33.197002/-82.82517" type="TO_DUNGEON"/>
-<link parentId="1879456571" contentLayerId="0" target="1879461816" label="To: Sirgon's Manor" from="-32.635635/-82.52916" to="-33.17245/-82.650955" type="TO_DUNGEON"/>
 <link parentId="1879443714" contentLayerId="0" target="1879443714" label="To: Abandoned Burrow" from="-19.406454/-40.524708" to="-19.311943/-40.534874" type="TO_DUNGEON"/>
 <link parentId="1879443714" contentLayerId="0" target="1879443714" label="To: Abandoned Burrow" from="-19.340292/-40.530468" to="-19.423662/-40.521385" type="TO_DUNGEON"/>
 <link parentId="1879063993" contentLayerId="0" target="1879092130" label="To: The Delving of Frór" from="-18.96623/-19.827528" to="53.562187/-67.46128" type="TO_DUNGEON"/>
 <link parentId="1879439521" contentLayerId="0" target="1879443714" label="To: Abandoned Burrow" from="-18.18705/-40.198193" to="-19.852987/-40.449627" type="TO_DUNGEON"/>
 <link parentId="1879063934" contentLayerId="0" target="1879048293" label="To: Thingroth" from="-18.189932/-29.29625" to="-19.151571/-30.531572" type="TO_DUNGEON"/>
+<link parentId="1879456571" contentLayerId="0" target="1879461816" label="To: Sirgon's Manor" from="-32.635635/-82.52916" to="-33.17245/-82.650955" type="TO_DUNGEON"/>
 <link parentId="1879456571" contentLayerId="0" target="1879461816" label="To: Sirgon's Manor" from="-32.53708/-82.749214" to="-33.019814/-82.99365" type="TO_DUNGEON"/>
 <link parentId="1879181894" contentLayerId="0" target="1879184280" label="To: The Brenin's Hall" from="-17.318663/-66.463776" to="52.13119/14.742207" type="TO_DUNGEON"/>
 <link parentId="1879439521" contentLayerId="0" target="1879443597" label="To: Fernbrake Cot" from="-17.380497/-39.4055" to="-17.986181/-39.5851" type="TO_DUNGEON"/>
@@ -1278,7 +1280,6 @@
 <link parentId="1879201776" contentLayerId="268435984" target="1879220512" label="To: Prison-caves" from="-7.7495017/-75.4821" to="54.845703/-94.27717" type="TO_DUNGEON"/>
 <link parentId="1879501361" contentLayerId="0" target="1879501371" label="To: Premium House" from="-8.224941/-28.033056" to="41.197247/43.731094" type="TO_DUNGEON"/>
 <link parentId="1879106669" contentLayerId="0" target="1879144811" label="To: Filgogân" from="-7.477842/-53.06374" to="-7.1762204/-54.76348" type="TO_DUNGEON"/>
-<link parentId="1879462982" contentLayerId="0" target="1879461253" label="To: Great Hall of Tumladen" from="-30.605839/-75.80943" to="-30.75622/-76.7851" type="TO_DUNGEON"/>
 <link parentId="1879501361" contentLayerId="0" target="1879501372" label="To: Deluxe Premium House" from="-6.819453/-26.587471" to="42.0/43.675" type="TO_DUNGEON"/>
 <link parentId="1879106667" contentLayerId="0" target="1879185844" label="To: Minas Elendúr" from="-6.5002537/-48.615185" to="51.638905/22.495165" type="TO_DUNGEON"/>
 <link parentId="1879106667" contentLayerId="0" target="1879185844" label="To: Minas Elendúr" from="-6.5002537/-48.64671" to="51.638905/22.495165" type="TO_DUNGEON"/>
@@ -1288,20 +1289,21 @@
 <link parentId="1879201772" contentLayerId="0" target="1879212617" label="To: The Savage Dens" from="-5.4501853/-81.6612" to="51.06742/3.6205566" type="TO_DUNGEON"/>
 <link parentId="1879201772" contentLayerId="0" target="1879212617" label="To: The Savage Dens" from="-5.6113377/-80.620285" to="51.563103/4.122637" type="TO_DUNGEON"/>
 <link parentId="1879106669" contentLayerId="0" target="1879144813" label="To: The Brackwater" from="-5.236289/-50.319622" to="-5.4227734/-49.53591" type="TO_DUNGEON"/>
+<link parentId="1879462982" contentLayerId="0" target="1879461253" label="To: Great Hall of Tumladen" from="-30.605839/-75.80943" to="-30.75622/-76.7851" type="TO_DUNGEON"/>
 <link parentId="1879456572" contentLayerId="0" target="1879464251" label="To: Roaring Cavern" from="-30.486464/-74.1271" to="-30.800184/-75.01133" type="TO_DUNGEON"/>
 <link parentId="1879201772" contentLayerId="0" target="1879212617" label="To: The Savage Dens" from="-4.1387596/-82.89949" to="51.370018/3.1064062" type="TO_DUNGEON"/>
-<link parentId="1879456572" contentLayerId="0" target="1879464290" label="To: Scrollman's Cleave" from="-26.967567/-75.5531" to="-27.554443/-75.56406" type="TO_DUNGEON"/>
 <link parentId="1879063939" contentLayerId="0" target="1879457147" label="To: The Last Homely House" from="-3.1006055/-29.595312" to="54.15277/63.11039" type="TO_DUNGEON"/>
 <link parentId="1879063939" contentLayerId="268435477" target="1879457147" label="To: The Last Homely House" from="-3.0999024/-29.594746" to="54.15277/63.11039" type="TO_DUNGEON"/>
 <link parentId="1879063939" contentLayerId="0" target="1879457147" label="To: The Last Homely House" from="-3.378623/-29.77039" to="53.740566/63.110703" type="TO_DUNGEON"/>
+<link parentId="1879456572" contentLayerId="0" target="1879464290" label="To: Scrollman's Cleave" from="-26.967567/-75.5531" to="-27.554443/-75.56406" type="TO_DUNGEON"/>
 <link parentId="1879063944" contentLayerId="0" target="1879048493" label="To: Halmur Stoneshaper's Tomb" from="0.21733397/-28.294453" to="53.179043/-19.575605" type="TO_DUNGEON"/>
 <link parentId="1879063944" contentLayerId="0" target="1879051242" label="To: Gabilazan Vault" from="0.0016699218/-27.31622" to="51.599648/72.21035" type="TO_DUNGEON"/>
 <link parentId="1879462983" contentLayerId="0" target="1879461251" label="To: Hall of the Gentle Hand" from="-25.556406/-73.21611" to="-25.585976/-73.08388" type="TO_DUNGEON"/>
 <link parentId="1879462983" contentLayerId="0" target="1879464349" label="To: Imloth Melui Warehouse" from="-25.211533/-73.50861" to="-26.042744/-73.93711" type="TO_DUNGEON"/>
-<link parentId="1879500846" contentLayerId="0" target="1879517913" label="To: Jâr Obadal" from="-58.25825/-64.336" to="54.02201/36.72536" type="TO_DUNGEON"/>
 <link parentId="1879063946" contentLayerId="268435531" target="1879084147" label="To: Bávor Wyrm-brand's Tomb" from="0.8221191/-17.525625" to="1.6073339/-18.478184" type="TO_DUNGEON"/>
 <link parentId="1879063946" contentLayerId="268435531" target="1879084147" label="To: Bávor Wyrm-brand's Tomb" from="0.8590039/-17.724375" to="1.6073339/-18.478184" type="TO_DUNGEON"/>
 <link parentId="1879063946" contentLayerId="268435531" target="1879084147" label="To: Bávor Wyrm-brand's Tomb" from="0.7980957/-17.44621" to="1.6073339/-18.478184" type="TO_DUNGEON"/>
+<link parentId="1879500846" contentLayerId="0" target="1879517913" label="To: Jâr Obadal" from="-58.25825/-64.336" to="54.02201/36.72536" type="TO_DUNGEON"/>
 <link parentId="1879094892" contentLayerId="0" target="1879101645" label="To: Goblin-town Tunnels" from="5.3984766/-20.283623" to="53.88537/-69.88157" type="TO_DUNGEON"/>
 <link parentId="1879094892" contentLayerId="0" target="1879101645" label="To: Goblin-town Tunnels" from="6.167158/-20.751991" to="55.830173/-70.6459" type="TO_DUNGEON"/>
 <link parentId="1879094892" contentLayerId="0" target="1879102356" label="To: Thorgest's Haven" from="7.0380564/-24.549463" to="6.564717/-25.431562" type="TO_DUNGEON"/>
@@ -1356,14 +1358,14 @@
 <link parentId="1879334675" contentLayerId="2" target="1879335467" label="To: Clothiers' Fellow-hall" from="-17.98625/-66.254814" to="55.07504/62.800194" type="TO_DUNGEON"/>
 <link parentId="1879334675" contentLayerId="0" target="1879393500" label="To: The Eagle and Star" from="-17.40128/-66.66218" to="56.32715/59.496307" type="TO_DUNGEON"/>
 <link parentId="1879334675" contentLayerId="2" target="1879335468" label="To: Old Guest-house" from="-16.955029/-66.38899" to="54.62113/66.012596" type="TO_DUNGEON"/>
-<link parentId="1879334675" contentLayerId="0" target="1879335463" label="To: City Stables of Minas Tirith" from="-16.972939/-65.60012" to="54.84404/36.299248" type="TO_DUNGEON"/>
 <link parentId="1879048295" contentLayerId="0" target="1879092134" label="To: Blue Stone Garrison" from="46.720917/76.66955" to="53.51408/-74.00738" type="TO_DUNGEON"/>
 <link parentId="1879048295" contentLayerId="0" target="1879147415" label="To: Weaponsmith's Guild-hall" from="48.440212/77.00298" to="51.54035/49.976875" type="TO_DUNGEON"/>
 <link parentId="1879048295" contentLayerId="0" target="1879147414" label="To: Metalworker's Guild-hall" from="48.068768/77.01137" to="51.688984/48.640118" type="TO_DUNGEON"/>
 <link parentId="1879093805" contentLayerId="0" target="1879162981" label="To: The Festival Arena" from="47.638966/76.68635" to="52.82742/-105.676056" type="TO_DUNGEON"/>
 <link parentId="1879093805" contentLayerId="0" target="1879184999" label="To: The Ale Association Ale-hall" from="47.52246/76.68289" to="53.19621/-103.062164" type="TO_DUNGEON"/>
-<link parentId="1879334675" contentLayerId="0" target="1879328876" label="To: City Stables of Minas Tirith" from="-16.868145/-65.556076" to="54.599297/36.315548" type="TO_DUNGEON"/>
+<link parentId="1879334675" contentLayerId="0" target="1879335463" label="To: City Stables of Minas Tirith" from="-16.972939/-65.60012" to="54.84404/36.299248" type="TO_DUNGEON"/>
 <link parentId="1879223143" contentLayerId="2" target="1879223137" label="To: The Keg-race of Thorin's Hall" from="49.503418/-109.04945" to="54.38295/-111.00475" type="TO_DUNGEON"/>
+<link parentId="1879334675" contentLayerId="0" target="1879328876" label="To: City Stables of Minas Tirith" from="-16.868145/-65.556076" to="54.599297/36.315548" type="TO_DUNGEON"/>
 <link parentId="1879140598" contentLayerId="0" target="1879087594" label="To: The Eyes and Guard Tavern" from="49.743748/-119.46898" to="53.607986/-121.052704" type="TO_DUNGEON"/>
 <link parentId="1879191258" contentLayerId="0" target="1879048390" label="To: Blackwold Camp" from="51.217342/3.8531444" to="50.367302/3.946123" type="TO_DUNGEON"/>
 <link parentId="1879406178" contentLayerId="0" target="1879051237" label="To: Rockbelly Pit" from="50.001797/11.433105" to="51.223633/75.108025" type="TO_DUNGEON"/>
@@ -1376,8 +1378,8 @@
 <link parentId="1879210152" contentLayerId="0" target="1879210151" label="To: Hoarwell Water Cavern" from="50.8158/-3.046992" to="51.619217/-5.2637696" type="TO_DUNGEON"/>
 <link parentId="1879140598" contentLayerId="0" target="1879087594" label="To: The Eyes and Guard Tavern" from="50.743847/-1.2997851" to="53.607986/-121.052704" type="TO_DUNGEON"/>
 <link parentId="1879140598" contentLayerId="0" target="1879409238" label="To: Annâk-khurfu" from="50.84537/-1.1311523" to="47.6/68.8117" type="TO_DUNGEON"/>
-<link parentId="1879334685" contentLayerId="0" target="1879339255" label="To: Círgalar" from="-12.668701/-51.127186" to="54.72039/19.793749" type="TO_DUNGEON"/>
 <link parentId="1879140598" contentLayerId="0" target="1879502997" label="To: Lalia's Market" from="50.690525/-1.2483886" to="54.76574/-51.024998" type="TO_DUNGEON"/>
+<link parentId="1879334685" contentLayerId="0" target="1879339255" label="To: Círgalar" from="-12.668701/-51.127186" to="54.72039/19.793749" type="TO_DUNGEON"/>
 <link parentId="1879334685" contentLayerId="0" target="1879339257" label="To: Tham Falthad" from="-13.040634/-50.71467" to="54.329414/21.278545" type="TO_DUNGEON"/>
 <link parentId="1879063919" contentLayerId="0" target="1879322485" label="To: Húrin's Hall" from="-12.14833/-73.46386" to="53.407852/73.566795" type="TO_DUNGEON"/>
 <link parentId="1879063919" contentLayerId="0" target="1879322487" label="To: Abandoned Vault" from="-11.174824/-76.11895" to="53.00025/70.76406" type="TO_DUNGEON"/>
@@ -1394,11 +1396,11 @@
 <link parentId="1879232927" contentLayerId="2" target="1879087594" label="To: The Eyes and Guard Tavern" from="51.025253/-120.49161" to="53.342712/-119.209564" type="TO_DUNGEON"/>
 <link parentId="1879048687" contentLayerId="2" target="1879087594" label="To: The Eyes and Guard Tavern" from="51.31709/-117.96314" to="53.227146/-119.20778" type="TO_DUNGEON"/>
 <link parentId="1879048687" contentLayerId="0" target="1879087594" label="To: The Eyes and Guard Tavern" from="51.378475/-117.862755" to="53.607986/-121.052704" type="TO_DUNGEON"/>
-<link parentId="1879334677" contentLayerId="0" target="1879339575" label="To: Osgiliath Culverts" from="-8.814707/-62.69042" to="56.40404/75.08623" type="TO_DUNGEON"/>
-<link parentId="1879334677" contentLayerId="2" target="1879339573" label="To: The Dome of Stars" from="-9.088047/-61.5263" to="54.10045/70.919624" type="TO_DUNGEON"/>
 <link parentId="1879198096" contentLayerId="0" target="1879198101" label="To: Sâri-surma" from="51.306854/9.557217" to="49.984688/12.382871" type="TO_DUNGEON"/>
 <link parentId="1879198101" contentLayerId="0" target="1879198096" label="To: Sâri-surma" from="49.978592/12.427148" to="51.233047/9.562998" type="TO_DUNGEON"/>
 <link parentId="1879198101" contentLayerId="2" target="1879198101" label="To: Sâri-surma" from="50.78947/11.6659565" to="49.984688/12.382871" type="TO_DUNGEON"/>
+<link parentId="1879334677" contentLayerId="0" target="1879339575" label="To: Osgiliath Culverts" from="-8.814707/-62.69042" to="56.40404/75.08623" type="TO_DUNGEON"/>
+<link parentId="1879334677" contentLayerId="2" target="1879339573" label="To: The Dome of Stars" from="-9.088047/-61.5263" to="54.10045/70.919624" type="TO_DUNGEON"/>
 <link parentId="1879190927" contentLayerId="0" target="1879190927" label="To: The Haunted Burrow" from="52.04242/16.800419" to="51.87084/16.768436" type="TO_DUNGEON"/>
 <link parentId="1879190927" contentLayerId="0" target="1879191263" label="To: The Haunted Burrow" from="51.951874/16.835781" to="51.633633/16.85201" type="TO_DUNGEON"/>
 <link parentId="1879190927" contentLayerId="0" target="1879190927" label="To: The Haunted Burrow" from="51.85992/16.767754" to="51.739803/16.75411" type="TO_DUNGEON"/>
@@ -1457,9 +1459,9 @@
 <link parentId="1879185844" contentLayerId="0" target="1879185846" label="To: Delotham" from="51.61293/22.4412" to="51.642166/20.958721" type="TO_DUNGEON"/>
 <link parentId="1879185844" contentLayerId="0" target="1879185846" label="To: Delotham" from="51.638847/22.079481" to="51.7074/20.491346" type="TO_DUNGEON"/>
 <link parentId="1879185844" contentLayerId="0" target="1879185846" label="To: Delotham" from="53.244766/22.491678" to="53.27494/20.973993" type="TO_DUNGEON"/>
-<link parentId="1879334685" contentLayerId="0" target="1879339258" label="To: Adab Dolen" from="-8.321923/-43.863914" to="54.630272/22.955448" type="TO_DUNGEON"/>
 <link parentId="1879181986" contentLayerId="0" target="1879181986" label="To: The Flooded Ward" from="51.91738/36.268486" to="51.916405/36.30336" type="TO_DUNGEON"/>
 <link parentId="1879144827" contentLayerId="0" target="1879144826" label="To: Gador Gúlaran" from="52.49285/39.76539" to="51.09873/37.20864" type="TO_DUNGEON"/>
+<link parentId="1879334685" contentLayerId="0" target="1879339258" label="To: Adab Dolen" from="-8.321923/-43.863914" to="54.630272/22.955448" type="TO_DUNGEON"/>
 <link parentId="1879147413" contentLayerId="0" target="1879103797" label="To: Craft-hall of Esteldín" from="51.91363/40.49037" to="51.02529/65.99" type="TO_DUNGEON"/>
 <link parentId="1879147416" contentLayerId="0" target="1879457147" label="To: The Last Homely House" from="51.648064/42.206093" to="53.922188/62.99818" type="TO_DUNGEON"/>
 <link parentId="1879147411" contentLayerId="0" target="1879103797" label="To: Craft-hall of Esteldín" from="51.986893/43.616756" to="51.026367/66.0851" type="TO_DUNGEON"/>
@@ -1521,18 +1523,18 @@
 <link parentId="1879389185" contentLayerId="0" target="1879393872" label="To: Barad Orhant, the Tower of the Treegarth" from="0.53527343/-66.11071" to="56.41455/53.623005" type="TO_DUNGEON"/>
 <link parentId="1879389185" contentLayerId="0" target="1879393872" label="To: Barad Orhant, the Tower of the Treegarth" from="0.54908204/-66.42886" to="56.10453/53.199314" type="TO_DUNGEON"/>
 <link parentId="1879389185" contentLayerId="0" target="1879394170" label="To: Búrzangh" from="0.92139643/-66.22794" to="54.799686/55.20119" type="TO_DUNGEON"/>
-<link parentId="1879389185" contentLayerId="0" target="1879393869" label="To: Barad Angarth, the Gate-wardens' Keep" from="0.71814454/-65.84423" to="56.388103/56.16281" type="TO_DUNGEON"/>
-<link parentId="1879389185" contentLayerId="0" target="1879393869" label="To: Barad Angarth, the Gate-wardens' Keep" from="0.6597558/-65.48151" to="56.414158/56.822712" type="TO_DUNGEON"/>
 <link parentId="1879109010" contentLayerId="0" target="1879103872" label="To: Icereave Mines" from="53.59291/-34.44081" to="52.667713/-34.033516" type="TO_DUNGEON"/>
 <link parentId="1879103872" contentLayerId="0" target="1879109010" label="To: Foreman's Quarters" from="52.67625/-34.045868" to="53.59213/-34.456512" type="TO_DUNGEON"/>
+<link parentId="1879389185" contentLayerId="0" target="1879393869" label="To: Barad Angarth, the Gate-wardens' Keep" from="0.71814454/-65.84423" to="56.388103/56.16281" type="TO_DUNGEON"/>
+<link parentId="1879389185" contentLayerId="0" target="1879393869" label="To: Barad Angarth, the Gate-wardens' Keep" from="0.6597558/-65.48151" to="56.414158/56.822712" type="TO_DUNGEON"/>
 <link parentId="1879389185" contentLayerId="268436347" target="1879393474" label="To: Hall of the Moon" from="1.7743067/-67.78843" to="56.40908/11.801943" type="TO_DUNGEON"/>
 <link parentId="1879389185" contentLayerId="0" target="1879393474" label="To: Hall of the Moon" from="1.7743067/-67.78843" to="56.40908/11.801943" type="TO_DUNGEON"/>
 <link parentId="1879389185" contentLayerId="0" target="1879393871" label="To: Barad Arthir, the Lofty Watch-fort" from="1.2332226/-67.45309" to="56.687283/54.79951" type="TO_DUNGEON"/>
-<link parentId="1879338152" contentLayerId="2" target="1879348730" label="To: Durthang" from="1.4607617/-48.163006" to="54.80039/77.07838" type="TO_DUNGEON"/>
 <link parentId="1879413348" contentLayerId="0" target="1879413346" label="To: Writhenset" from="52.529823/-14.737743" to="52.712147/-14.789717" type="TO_DUNGEON"/>
 <link parentId="1879413346" contentLayerId="0" target="1879413348" label="To: Haudh Eglan" from="52.682087/-14.794795" to="52.51203/-14.733349" type="TO_DUNGEON"/>
-<link parentId="1879338148" contentLayerId="2" target="1879348730" label="To: Durthang" from="1.4321387/-46.523342" to="54.80033/77.67805" type="TO_DUNGEON"/>
+<link parentId="1879338152" contentLayerId="2" target="1879348730" label="To: Durthang" from="1.4607617/-48.163006" to="54.80039/77.07838" type="TO_DUNGEON"/>
 <link parentId="1879048512" contentLayerId="268435527" target="1879048501" label="To: The House of Tom Bombadil" from="53.85373/-10.3713665" to="53.120117/-15.554716" type="TO_DUNGEON"/>
+<link parentId="1879338148" contentLayerId="2" target="1879348730" label="To: Durthang" from="1.4321387/-46.523342" to="54.80033/77.67805" type="TO_DUNGEON"/>
 <link parentId="1879389185" contentLayerId="0" target="1879396466" label="To: The Wracking-hall" from="2.2172265/-67.63276" to="55.996895/46.962166" type="TO_DUNGEON"/>
 <link parentId="1879389185" contentLayerId="0" target="1879395611" label="To: The Altar of Death" from="2.2364843/-67.38822" to="56.083965/48.40006" type="TO_DUNGEON"/>
 <link parentId="1879389185" contentLayerId="0" target="1879396468" label="To: The Gloomwaters" from="2.4266992/-67.27917" to="56.486893/45.184628" type="TO_DUNGEON"/>
@@ -2560,5 +2562,4 @@
 <link parentId="1879466306" contentLayerId="0" target="1879470638" label="To: Nurlagam" from="-90.73652/-53.821365" to="-90.79939/-53.985287" type="TO_DUNGEON"/>
 <link parentId="1879466308" contentLayerId="0" target="1879473816" label="To: Windshear Styles" from="-89.44193/-69.45439" to="53.21078/-25.95912" type="TO_DUNGEON"/>
 <link parentId="1879466308" contentLayerId="0" target="1879473818" label="To: Dockside Apothecary" from="-89.62653/-69.35282" to="53.135487/-32.363056" type="TO_DUNGEON"/>
-<link parentId="1879466308" contentLayerId="0" target="1879473820" label="To: The Brew and Bounty" from="-89.382286/-69.09408" to="53.25998/-29.19002" type="TO_DUNGEON"/>
 </links>
